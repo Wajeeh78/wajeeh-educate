@@ -219,6 +219,29 @@ textarea{min-height:110px;resize:vertical}
 .belief blockquote em{font-style:normal;color:var(--accent-2)}
 .belief .sig{font-family:var(--mono);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;opacity:.75}
 
+/* founder section */
+.founder{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,80px);align-items:start}
+@media (max-width:900px){.founder{grid-template-columns:1fr}}
+.idcard{background:var(--surface);border:1px solid var(--line);border-radius:28px;padding:32px;display:grid;gap:22px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.idcard::after{content:"";position:absolute;inset:auto -40px -60px auto;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--sun) 35%,transparent),transparent 70%)}
+.mono{width:96px;height:96px;border-radius:50%;display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:2rem;color:var(--accent-ink);background:conic-gradient(from 200deg,var(--accent),var(--sun),var(--accent));box-shadow:0 0 0 6px color-mix(in srgb,var(--accent) 16%,transparent)}
+.idcard .nm{font-family:var(--display);font-weight:800;font-size:1.7rem;letter-spacing:-.02em;line-height:1.1}
+.idcard .role{color:var(--muted);font-weight:600;margin-top:4px}
+.creds{list-style:none;padding:0;margin:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.creds li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:baseline;padding-block:12px;border-bottom:1px solid var(--line)}
+.creds b{font-family:var(--display);font-size:1.25rem;color:var(--accent);font-variant-numeric:tabular-nums;min-width:2.2ch}
+.creds span{font-weight:600}
+.bio{display:grid;gap:20px}
+.bio .bold{font-family:var(--display);font-weight:800;font-size:clamp(1.9rem,4.4vw,3.2rem);line-height:1.05;letter-spacing:-.03em}
+.bio .bold em{font-style:normal;background:linear-gradient(100deg,var(--accent),var(--sun));-webkit-background-clip:text;background-clip:text;color:transparent}
+.bio p{font-size:1.08rem;color:var(--muted)}
+.bio p strong{color:var(--ink)}
+.creed{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:8px}
+@media (max-width:700px){.creed{grid-template-columns:1fr}}
+.creed div{border-top:3px solid var(--ink);padding-top:14px;display:grid;gap:6px}
+.creed h3{font-size:1.05rem}
+.creed p{font-size:.95rem}
+
 /* path section */
 .road{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;position:relative}
 @media (max-width:960px){.road{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -252,6 +275,7 @@ footer .big em{font-style:normal;color:var(--accent)}
     <a class="brand" href="#top"><i aria-hidden="true"></i>Steady SAT</a>
     <div class="links">
       <a class="hide-sm" href="#why">Why</a>
+      <a class="hide-sm" href="#founder">Founder</a>
       <a class="hide-sm" href="#how">How it works</a>
       <a class="hide-sm" href="#path">Your path</a>
       <a class="hide-sm" href="#breathe">Breathe</a>
@@ -302,8 +326,38 @@ footer .big em{font-style:normal;color:var(--accent)}
     <figure class="belief" style="margin:0">
       <span class="mark" aria-hidden="true">“</span>
       <blockquote>I believe education is the most powerful tool we have to <em>change the world.</em> Together, we can make sure no one is left behind.</blockquote>
-      <figcaption class="sig">Founder, Steady SAT</figcaption>
+      <figcaption class="sig">Wajeeh Ahmed · Founder, Steady SAT</figcaption>
     </figure>
+  </div>
+</section>
+
+<section class="band" id="founder" style="padding-top:0">
+  <div class="wrap founder">
+    <aside class="idcard" aria-label="Founder profile">
+      <div class="mono" aria-hidden="true">WA</div>
+      <div>
+        <div class="nm">Wajeeh Ahmed</div>
+        <div class="role">Founder, Steady SAT · Computer Science · Researcher</div>
+      </div>
+      <ul class="creds">
+        <li><b>4</b><span>International research publications with Springer</span></li>
+        <li><b>1</b><span>Book chapter, forthcoming</span></li>
+        <li><b>#1</b><span>Youngest researcher at the institution</span></li>
+        <li><b>$0</b><span>What Steady SAT will ever charge a student</span></li>
+      </ul>
+    </aside>
+    <div class="bio">
+      <span class="eyebrow">About the founder</span>
+      <p class="bold">Grit gets you started. <em>Kindness makes it count.</em></p>
+      <p><strong>Wajeeh Ahmed is a Computer Science major and an internationally published researcher.</strong> He started early, becoming the youngest researcher at his institution, and has since authored four research papers published by Springer, with a book chapter on the way.</p>
+      <p>His belief is simple: <strong>almost anything is achievable when you work hard and work smart.</strong> That holds for an exam, a research paper, an invention, or a life. Inspired by the people who changed the world, he set out to learn from the greats and to do something great with it.</p>
+      <p>But talent and effort aren't the whole story. <strong>The world needs people who are kinder and more selfless</strong>, people who use what they've built to lift others. Steady SAT is that idea in practice: real expertise, given freely, to push the world toward something more positive and more inventive.</p>
+      <div class="creed">
+        <div><h3>Hard work &amp; grit</h3><p>Show up every day, especially on the days it's hard.</p></div>
+        <div><h3>Work smart</h3><p>Effort counts most when it's aimed at the right thing.</p></div>
+        <div><h3>Lift others</h3><p>Success means more when you share it.</p></div>
+      </div>
+    </div>
   </div>
 </section>
 
