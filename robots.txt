@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wajeeh78.github.io/wajeeh-educate/sitemap.xml
